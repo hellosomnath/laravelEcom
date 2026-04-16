@@ -1,0 +1,15 @@
+body {
+    background-color: lightyellow;
+}
+
+.navbar {
+    background-color:  lightseagreen !important;
+}
+
+.navbar-brand{
+    color:  yellow !important;
+}
+
+.nav-link {
+    color:  lightyellow !important;
+}
